@@ -8,3 +8,6 @@ out/
 next-env.d.ts
 npm-debug.log*
 .DS_Store
+
+# oh-my-claudecode 작업 상태
+.omc/
