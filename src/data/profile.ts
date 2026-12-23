@@ -10,11 +10,10 @@ export type ProfileData = {
   image: string;
 };
 
-// TODO: 보여 주기용 더미 값입니다. 실제 이름, 소개, 사진으로 바꾸세요.
 export const profile: ProfileData = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "/profile.jpg",
 };
 
 // TODO: 보여 주기용 더미 주소입니다. 실제 내 링크로 바꾸세요.
