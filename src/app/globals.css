@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic",
+      system-ui, sans-serif;
+    word-break: keep-all;
+  }
+}
