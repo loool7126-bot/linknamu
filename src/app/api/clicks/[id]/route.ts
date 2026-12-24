@@ -16,7 +16,7 @@ export async function GET(
   }
 
   try {
-    const click = await getDb()
+    const click = await (await getDb())
       .collection<ClickDocument>("clicks")
       .findOne({ _id: id });
     return Response.json(
@@ -42,7 +42,7 @@ export async function POST(
   }
 
   try {
-    await getDb()
+    await (await getDb())
       .collection<ClickDocument>("clicks")
       .updateOne({ _id: id }, { $inc: { count: 1 } }, { upsert: true });
     return new Response(null, { status: 204 });
